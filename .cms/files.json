@@ -1,9 +1,15 @@
 [
   "index.html",
+  "posts/i-built-my-homelab-for-something.html",
   "posts/hello-world.html",
   "about.html",
   "archive.html",
   "tags.html",
+  "tags/homelab.html",
+  "tags/kubernetes.html",
+  "tags/devops.html",
+  "tags/self-hosted.html",
+  "tags/infrastructure-as-code.html",
   "tags/meta.html",
   "tags/markdown.html",
   "404.html",
@@ -12,11 +18,5 @@
   ".nojekyll",
   "favicon.svg",
   "favicon.ico",
-  "apple-touch-icon.png",
-  "tags/homelab.html",
-  "tags/kubernetes.html",
-  "tags/devops.html",
-  "tags/self-hosted.html",
-  "tags/infrastructure-as-code.html",
-  "posts/i-built-my-homelab-for-something.html"
+  "apple-touch-icon.png"
 ]

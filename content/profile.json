@@ -12,6 +12,37 @@
     }
   ],
   "skills": null,
-  "experience": null,
-  "education": null
+  "experience": [
+    {
+      "role": "Platform Software Engineer - MLOps",
+      "company": "Woven by Toyota, Inc.",
+      "period": "June 2026 - now",
+      "description": ""
+    },
+    {
+      "role": "Software Engineer - Backend",
+      "company": "PT. Setiap Hari Dipakai (Evermos)",
+      "period": "September 2021 - June 2026",
+      "description": ""
+    },
+    {
+      "role": "Backend Developer",
+      "company": "PT. Fatiha Sakti (Fast8 Group)",
+      "period": "December 2020 - August 2021",
+      "description": ""
+    },
+    {
+      "role": "Backend Developer",
+      "company": "PT. Aplikasi UNIQ Indonesia",
+      "period": "November 2018 - November 2020",
+      "description": ""
+    }
+  ],
+  "education": [
+    {
+      "school": "Ahmad Dahlan University",
+      "degree": "Bachelor of Science in Computer Science",
+      "period": "2016 - 2020"
+    }
+  ]
 }
