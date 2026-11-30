@@ -13,6 +13,8 @@
   "tags/meta.html",
   "tags/markdown.html",
   "404.html",
+  "assets/giscus-light.css",
+  "assets/giscus-dark.css",
   "assets/style.css",
   "assets/blog.js",
   ".nojekyll",

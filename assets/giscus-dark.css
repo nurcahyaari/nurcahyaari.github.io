@@ -1,0 +1,13 @@
+@import url("https://giscus.app/themes/dark.css");
+main {
+  --color-canvas-default: #16181c;
+  --color-canvas-overlay: #1e2126;
+  --color-canvas-subtle: #1e2126;
+  --color-canvas-inset: #181b20;
+  --color-fg-default: #d6d3cd;
+  --color-fg-muted: #9a968e;
+  --color-fg-subtle: #9a968e;
+  --color-border-default: #2c3037;
+  --color-border-muted: #2c3037;
+  --color-accent-fg: #e0a06a;
+}

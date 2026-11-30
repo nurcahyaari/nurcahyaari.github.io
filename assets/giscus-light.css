@@ -1,0 +1,13 @@
+@import url("https://giscus.app/themes/light.css");
+main {
+  --color-canvas-default: #faf8f3;
+  --color-canvas-overlay: #f2eee5;
+  --color-canvas-subtle: #f2eee5;
+  --color-canvas-inset: #f4f3f0;
+  --color-fg-default: #2e2c29;
+  --color-fg-muted: #6b665c;
+  --color-fg-subtle: #6b665c;
+  --color-border-default: #e3ddd0;
+  --color-border-muted: #e3ddd0;
+  --color-accent-fg: #9a4f1f;
+}

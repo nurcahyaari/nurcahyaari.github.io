@@ -1,5 +1,6 @@
 {
   "title": "nurcahyaari",
+  "url": "https://nurcahyaari.github.io",
   "description": "Notes on code, tools and things I learn.",
   "author": "Ari Nurcahya",
   "avatar": "",
@@ -15,6 +16,20 @@
     "tags",
     "about"
   ],
+  "share": [
+    "native",
+    "copy",
+    "x",
+    "linkedin"
+  ],
+  "discussion": {
+    "comments": true,
+    "reactions": true,
+    "repo": "nurcahyaari/nurcahyaari.github.io",
+    "repo_id": "MDEwOlJlcG9zaXRvcnkyMjA3NDQyMjU=",
+    "category": "Announcements",
+    "category_id": "DIC_kwDODShKIc4DMUUD"
+  },
   "fonts": {
     "body": "Literata",
     "heading": "Inter",
