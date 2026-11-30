@@ -8,7 +8,7 @@ tags:
     - Self Hosted
     - Infrastructure as Code
 date: 2026-11-30T11:14:49.785011377Z
-updated: 2026-11-30T13:34:43.289119663Z
+updated: 2026-11-30T13:46:56.396160379Z
 ---
 
 ## Background
@@ -173,8 +173,8 @@ I still can't read my Galant's ECU. But now I have a server waiting for that dat
 
 Everything in this article is open source:
 
-Manifests (Flux/GitOps):  <https://github.com/nurcahyaari-lab/nurcahyaari-lab-manifests>
+Manifests (Flux/GitOps): <https://github.com/nurcahyaari-lab/nurcahyaari-lab-manifests>
 
-Infra code (OpenTofu + Ansible): [https://github.com/nurcahyaari-lab/nurcahyaari-lab-infra](https://github.com/nurcahyaari-lab/nurcahyaari-lab-manifests)
+Infra code (OpenTofu + Ansible): <https://github.com/nurcahyaari-lab/nurcahyaari-lab-infra>
 
 CMS: [https://github.com/nurcahyaari-lab/github-cms](https://github.com/nurcahyaari-lab/nurcahyaari-lab-manifests)
