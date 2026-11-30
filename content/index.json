@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "slug": "i-built-my-homelab-for-something",
+      "title": "I built my homelab for something...",
+      "draft": true,
+      "date": "2026-11-30T11:14:49.785011377Z"
+    },
+    {
       "slug": "hello-world",
       "title": "Hello, world",
       "summary": "The first post on this blog, and a tour of what markdown can do here.",
