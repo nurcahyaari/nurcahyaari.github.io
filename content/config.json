@@ -30,6 +30,10 @@
     "category": "Announcements",
     "category_id": "DIC_kwDODShKIc4DMUUD"
   },
+  "analytics": {
+    "goatcounter": "nurcahyaari",
+    "show_views": true
+  },
   "fonts": {
     "body": "Literata",
     "heading": "Inter",
