@@ -12,5 +12,11 @@
   ".nojekyll",
   "favicon.svg",
   "favicon.ico",
-  "apple-touch-icon.png"
+  "apple-touch-icon.png",
+  "tags/homelab.html",
+  "tags/kubernetes.html",
+  "tags/devops.html",
+  "tags/self-hosted.html",
+  "tags/infrastructure-as-code.html",
+  "posts/i-built-my-homelab-for-something.html"
 ]

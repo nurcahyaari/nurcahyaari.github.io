@@ -3,8 +3,16 @@
     {
       "slug": "i-built-my-homelab-for-something",
       "title": "I built my homelab for something...",
-      "draft": true,
-      "date": "2026-11-30T11:14:49.785011377Z"
+      "summary": "I wanted to build a telemetry tool for my old Mitsubishi Galant. Instead, I ended up building a Kubernetes homelab in Indonesia, managed from Japan.",
+      "tags": [
+        "Homelab",
+        "Kubernetes",
+        "DevOps",
+        "Self Hosted",
+        "Infrastructure as Code"
+      ],
+      "date": "2026-11-30T11:14:49.785011377Z",
+      "updated": "2026-11-30T13:34:43.289119663Z"
     },
     {
       "slug": "hello-world",
