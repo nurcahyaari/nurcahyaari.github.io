@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "slug": "let-s-setting-up-kubernetes-on-your-cluster",
+      "title": "Let's setting up Kubernetes on your cluster",
+      "draft": true,
+      "date": "2026-12-06T21:38:22.47275981Z"
+    },
+    {
       "slug": "i-built-my-homelab-for-something",
       "title": "I built my homelab for something...",
       "summary": "I wanted to build a telemetry tool for my old Mitsubishi Galant. Instead, I ended up building a Kubernetes homelab in Indonesia, managed from Japan.",
